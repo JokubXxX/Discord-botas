@@ -1,0 +1,12 @@
+Komandos:
+
+!help	- rodo visas komandas
+!roll	- išridena kauliuką
+!flip	- išmeta monetą
+!timer <seconds>	- pradeda laikmatį
+!bomb	- pradeda random laikmatį (1 - 30 sek.)
+!joke	- išsiunčia random pokštą apie kompiuterius
+!roles	- visos rolės ir žmonės turintys tas roles
+!poll <question>	- klausimas
+!clear <amount>	ištrina žinutes iš kanalo (admin only)
+!shutdown	- išjungia botą (admin only)
